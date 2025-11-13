@@ -1,0 +1,80 @@
+body{
+   margin: 0;
+   font-family: sans-serif;
+   color: #fff;
+}
+
+.container{
+   width: 40vw;
+   border: 2px solid #dddddd;
+   margin: 50px auto;   
+}
+
+.phone_screen{
+   border: 2px solid #000;
+   border-radius: 10px;
+   height: 60vh;
+   margin: auto;
+   width: 80%;
+   display: flex;
+   flex-direction: column;
+   padding: 5px;
+   background-image: url('https://logonoid.com/images/the-strokes-logo.jpg');
+   background-size: cover;
+   background-position: center;
+}
+
+.phone_notifications, .phone_body{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+}
+
+.phone_notifications{
+   position: relative;
+}
+
+.clock{
+   position: absolute;
+}
+
+.phone_body{
+   margin: 30px 10px ;
+   height: 60vh;
+}
+
+.weather_temp{
+   font-size: 22px;
+   font-weight: bolder;
+}
+
+.weather_location, .date_details{
+   font-size: 12px;
+   font-weight: lighter;
+}
+
+.body_date{
+   display: flex;
+   flex-direction: column;
+   text-align: end;
+}
+
+
+.phone_apps{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.apps_folder{
+   display: flex;
+   flex-wrap: wrap;
+   width: 50px;
+}
+
+.apps{
+   border-radius: 7px;
+   border: 1px solid #222;
+   padding: 5px;
+}
+
